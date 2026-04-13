@@ -1,0 +1,72 @@
+ *{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+ }
+ .bag-img{
+    width: 100%;
+    max-width: 500px;
+ }
+ .bag-details{
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+ }
+ h1{
+    font-size: 40px;
+ }
+ .price{
+    color: black;
+ }
+ p{
+    color: gray;
+    font-size: 20px;;
+ }
+ button{
+    background: blue;
+    border: none;
+    padding: 10px 30px;
+    display: inline-block;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    align-self: center;
+ }
+ h1,p,button{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+ }
+ .thumbnails > img{
+    min-width: 0;
+ }
+ @media(max-width: 500px){
+.thumbnails{
+    display: none;
+}
+ }
+ @media(min-width: 750px){
+    #container{
+        display: flex;
+        flex-direction: row-reverse;
+        border: 2px solid gray;
+        padding: 30px;
+        margin: auto;
+        border-radius: 10px;
+    }
+    .thumbnails{
+        display: flex;
+    }
+    .products{
+        width: 40%; 
+    }
+    .bag-details{
+        width: 60%;
+    }
+    h1{
+        font-size:  60px;
+    }
+    button{
+        align-self:flex-start;
+    }
+
+ }
